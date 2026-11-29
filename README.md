@@ -61,14 +61,14 @@ If any of it does not reproduce, the claim above is wrong and I want to know.
 **Recent activity, pulled live from the repos below every night, not written by hand:**
 
 <!-- ACTIVITY:START -->
+- `2026-11-28` **dreamos-college-project** - Merge pull request #1 from zaidwhy/contribution/report-and-review ([`15221e3`](https://github.com/zaidwhy/dreamos-college-project/commit/15221e37d806f79a168846a7af35f27e1603fa27))
+- `2026-11-28` **dreamos-college-project** - Record review evidence and outstanding integration checks ([`a78f2cc`](https://github.com/zaidwhy/dreamos-college-project/commit/a78f2cc3be23014dd6818175e130663ed2a8afa5))
+- `2026-11-28` **dreamos-college-project** - Check the frontend build, Windows backend and monitoring pack in CI ([`2116ceb`](https://github.com/zaidwhy/dreamos-college-project/commit/2116ceb637abf67ceea88d93ee2d0d543cccef89))
+- `2026-11-28` **dreamos-college-project** - Expose graph selection through a keyboard-accessible file list ([`000f78f`](https://github.com/zaidwhy/dreamos-college-project/commit/000f78f6ef860dd66a4c00e97400e8fcf032a499))
+- `2026-11-28` **dreamos-college-project** - Keep chat session stable when browser storage is blocked ([`6748169`](https://github.com/zaidwhy/dreamos-college-project/commit/6748169ab8d3e36bd509801d7806f2551a6c59cd))
 - `2026-11-23` **augur** - README: hero image ([`65d11a8`](https://github.com/zaidwhy/augur/commit/65d11a8649cdebb0b4e434f0a07f79c43e7ba01b))
 - `2026-11-23` **coldread** - README: hero image ([`9826aea`](https://github.com/zaidwhy/coldread/commit/9826aea1b3d142975aea6aa843e2618c7462ab4e))
 - `2026-11-23` **resume-job-fit-ai** - README: hero image ([`5fe346c`](https://github.com/zaidwhy/resume-job-fit-ai/commit/5fe346c7055b2e5598f4dbf9214b4f5a303d6983))
-- `2026-11-18` **second-brain** - chore: snapshot pending work ([`7ab88bc`](https://github.com/zaidwhy/second-brain/commit/7ab88bc75fc7d558738a78d5bc3b17eed0727876))
-- `2026-11-18` **resume-job-fit-ai** - chore: snapshot pending work ([`1a31a45`](https://github.com/zaidwhy/resume-job-fit-ai/commit/1a31a45cd9d1b62d149abc91cd12adb3f4e6fc00))
-- `2026-11-18` **autocto** - chore: snapshot pending work ([`0b64931`](https://github.com/zaidwhy/autocto/commit/0b64931c9c91ed6f042c2a9c4880c43da1e4647d))
-- `2026-11-18` **dreamos-college-project** - chore: snapshot pending work ([`975e0c6`](https://github.com/zaidwhy/dreamos-college-project/commit/975e0c6184485667a8954ad9e216c9cad402d651))
-- `2026-11-18` **CivilizationOS** - chore: snapshot pending work ([`bc52f15`](https://github.com/zaidwhy/CivilizationOS/commit/bc52f15ebbd18d8a200199be042f2af3ac6b3eb5))
 <!-- ACTIVITY:END -->
 
 ---
@@ -159,7 +159,7 @@ One memory kernel, built once, imported by everything downstream instead of each
 | [CivilizationOS](https://civilization-os-murex.vercel.app) | `200 OK` |
 | [AFTERSHOCK](https://aftershock-qloo.vercel.app) | `200 OK` |
 
-*checked 2026-11-28 11:24 UTC, by the workflow that runs this page*
+*checked 2026-11-29 11:34 UTC, by the workflow that runs this page*
 <!-- STATUS:END -->
 
 ### [CivilizationOS](https://github.com/zaidwhy/CivilizationOS) - a society of agents, and a retrieval method that failed first
