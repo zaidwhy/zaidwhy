@@ -22,7 +22,7 @@ B.Tech Information Technology (Honors with Research), MGM University, graduating
 
 | Claim | Proof |
 |---|---|
-| 5 pull requests merged into libraries with **202k stars** combined | [transformers #50873](https://github.com/huggingface/transformers/pull/50873) · [sentence-transformers #4376](https://github.com/huggingface/sentence-transformers/pull/4376) · [tenacity #668](https://github.com/jd/tenacity/pull/668) · [returns #2480](https://github.com/dry-python/returns/pull/2480) · [gqlalchemy #390](https://github.com/memgraph/gqlalchemy/pull/390) |
+| 6 pull requests merged into libraries with **206k stars** combined | [transformers #50873](https://github.com/huggingface/transformers/pull/50873) · [sentence-transformers #4376](https://github.com/huggingface/sentence-transformers/pull/4376) · [tenacity #668](https://github.com/jd/tenacity/pull/668) · [returns #2480](https://github.com/dry-python/returns/pull/2480) · [mteb #5995](https://github.com/embeddings-benchmark/mteb/pull/5995) · [gqlalchemy #390](https://github.com/memgraph/gqlalchemy/pull/390) |
 | 4 tools published to 3 public registries, each installable in one line | [Docstep](https://marketplace.visualstudio.com/items?itemName=zaidwhy.docstep) · [tiebreak-rerank](https://pypi.org/project/tiebreak-rerank/) · [skilltether](https://www.npmjs.com/package/skilltether) · [repo-autocto](https://pypi.org/project/repo-autocto/) |
 | 27 pull requests merged into a **live production product** I did not build | [case study](case-studies/zabira-academy.md) |
 | A customer-support analytics dashboard built from scratch for a chat support team (Python, FastAPI, pandas): all 10 aggregate totals match the support platform's own report, 292 tests | no link: private repository, company work |
@@ -43,6 +43,7 @@ gh pr view 50873 --repo huggingface/transformers --json state,mergedAt,author
 gh pr view 4376 --repo huggingface/sentence-transformers --json state,mergedAt,author
 gh pr view 668  --repo jd/tenacity         --json state,mergedAt,author
 gh pr view 2480 --repo dry-python/returns  --json state,mergedAt,author
+gh pr view 5995 --repo embeddings-benchmark/mteb --json state,mergedAt,author
 gh pr view 390  --repo memgraph/gqlalchemy --json state,mergedAt,author
 
 # The research. Re-run the analysis on the shipped raw data.
@@ -303,6 +304,7 @@ A local-first memory and RAG engine imported by three separate apps instead of r
 - **[huggingface/sentence-transformers #4376](https://github.com/huggingface/sentence-transformers/pull/4376)** · 19.3k stars - input validation for `CrossEncoder.rank()`: a single string passed as the documents argument, or a negative `top_k`, now raises a clear error instead of being ranked character by character or silently dropping the lowest-scoring result, with regression tests.
 - **[jd/tenacity #668](https://github.com/jd/tenacity/pull/668)** · 8.8k stars - fixed static typing for `@retry`-decorated instance methods so bound-method signatures survive the decorator under mypy strict.
 - **[dry-python/returns #2480](https://github.com/dry-python/returns/pull/2480)** · 4.4k stars - relaxed `future()` / `future_safe()` parameter types from `Coroutine` to the broader `Awaitable` protocol.
+- **[embeddings-benchmark/mteb #5995](https://github.com/embeddings-benchmark/mteb/pull/5995)** · 3.5k stars - the BM25 baselines split Hindi, Telugu, Bengali and other Indic words apart because vowel signs and viramas were not counted as word characters; they now stay inside words (MIRACL nDCG@10: Hindi 0.167 to 0.398, Telugu 0.130 to 0.366; English unchanged), with two tests and bumped model revisions.
 - **[memgraph/gqlalchemy #390](https://github.com/memgraph/gqlalchemy/pull/390)** - added unary-operator support (`IS NOT NULL`) to the query builder, with tests, docs, and a signed CLA.
 
 **Patches landed in Firefox** (reviewed and landed through Phabricator, not GitHub PRs; all three small):
