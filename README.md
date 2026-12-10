@@ -63,14 +63,14 @@ If any of it does not reproduce, the claim above is wrong and I want to know.
 **Recent activity, pulled live from the repos below every night, not written by hand:**
 
 <!-- ACTIVITY:START -->
+- `2026-12-10` **CivilizationOS** - Log and handoff: SRW mentor review addressed, submission kit, submit 14... ([`9d88909`](https://github.com/zaidwhy/CivilizationOS/commit/9d8890972f12f9ffc083e012fd82c9563e05b21d))
+- `2026-12-10` **CivilizationOS** - tcmfbench: show_example prints one real-text scenario end to end for th... ([`ade7d65`](https://github.com/zaidwhy/CivilizationOS/commit/ade7d65840003b828dd9e1630738a305cb222cd0))
 - `2026-12-01` **dreamos-college-project** - Add final submission deck with morph transitions ([`b9f340b`](https://github.com/zaidwhy/dreamos-college-project/commit/b9f340b97fa4e680cfb78e3e891a413e921f3afc))
 - `2026-12-01` **dreamos-college-project** - Black book layout: split long tables, full-width figures, spacing after... ([`edc4d81`](https://github.com/zaidwhy/dreamos-college-project/commit/edc4d81c3baf82e28a973e740570f4ce6f10a3d8))
 - `2026-11-30` **dreamos-college-project** - Handoff: solo black book ([`14218d2`](https://github.com/zaidwhy/dreamos-college-project/commit/14218d2c80028c09cd92cd9cbc85f13ebf9d4a94))
 - `2026-11-30` **dreamos-college-project** - Black book: degree name B.Tech IT Honors with Research ([`1912edd`](https://github.com/zaidwhy/dreamos-college-project/commit/1912eddf9d282208f6c3403943aa3b33b5005011))
 - `2026-11-30` **dreamos-college-project** - Solo black book: degree name B.Tech Information Technology Honors with... ([`794f865`](https://github.com/zaidwhy/dreamos-college-project/commit/794f8653c0457d2922104ad5531b49fa24b51ddd))
 - `2026-11-23` **augur** - README: hero image ([`65d11a8`](https://github.com/zaidwhy/augur/commit/65d11a8649cdebb0b4e434f0a07f79c43e7ba01b))
-- `2026-11-23` **coldread** - README: hero image ([`9826aea`](https://github.com/zaidwhy/coldread/commit/9826aea1b3d142975aea6aa843e2618c7462ab4e))
-- `2026-11-23` **resume-job-fit-ai** - README: hero image ([`5fe346c`](https://github.com/zaidwhy/resume-job-fit-ai/commit/5fe346c7055b2e5598f4dbf9214b4f5a303d6983))
 <!-- ACTIVITY:END -->
 
 ---
@@ -161,7 +161,7 @@ One memory kernel, built once, imported by everything downstream instead of each
 | [CivilizationOS](https://civilization-os-murex.vercel.app) | `200 OK` |
 | [AFTERSHOCK](https://aftershock-qloo.vercel.app) | `200 OK` |
 
-*checked 2026-12-09 15:58 UTC, by the workflow that runs this page*
+*checked 2026-12-10 17:45 UTC, by the workflow that runs this page*
 <!-- STATUS:END -->
 
 ### [CivilizationOS](https://github.com/zaidwhy/CivilizationOS) - a society of agents, and a retrieval method that failed first
