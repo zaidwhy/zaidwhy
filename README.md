@@ -65,14 +65,14 @@ If any of it does not reproduce, the claim above is wrong and I want to know.
 **Recent activity, pulled live from the repos below every night, not written by hand:**
 
 <!-- ACTIVITY:START -->
+- `2026-12-15` **dreamos-college-project** - Update the cookie crate to 0.18.4 in the Tauri lockfile ([`64347d5`](https://github.com/zaidwhy/dreamos-college-project/commit/64347d5773ef3819398cd313185938f6af72ee40))
+- `2026-12-15` **dreamos-college-project** - Update filelock to the patched 4.3.0 release ([`35aad18`](https://github.com/zaidwhy/dreamos-college-project/commit/35aad1882307ade69ebcdca26044443c0b706e1c))
+- `2026-12-15` **second-brain** - Stop tracking the local venv freeze; requirements.txt is the dependency... ([`c37e4a2`](https://github.com/zaidwhy/second-brain/commit/c37e4a23dd8ba95a0c097052b3145ef9f3513092))
+- `2026-12-15` **resume-job-fit-ai** - Stop tracking the local venv freeze; requirements.txt is the dependency... ([`475ee9c`](https://github.com/zaidwhy/resume-job-fit-ai/commit/475ee9c0c7127f9f8b80f0dc355361fc02ab5c35))
+- `2026-12-15` **CivilizationOS** - Stop tracking the local venv freeze; requirements.txt is the dependency... ([`16cbe26`](https://github.com/zaidwhy/CivilizationOS/commit/16cbe26e861e0558871bc500a47130dfdc2a3470))
 - `2026-12-14` **dreamos-college-project** - Merge pull request #2 from zaidwhy/contribution/titanium-ui-only ([`1ba98d4`](https://github.com/zaidwhy/dreamos-college-project/commit/1ba98d46fc8dd70e5b85d40247b28bc80b45fa15))
 - `2026-12-10` **CivilizationOS** - Log and handoff: SRW mentor review addressed, submission kit, submit 14... ([`9d88909`](https://github.com/zaidwhy/CivilizationOS/commit/9d8890972f12f9ffc083e012fd82c9563e05b21d))
 - `2026-12-10` **CivilizationOS** - tcmfbench: show_example prints one real-text scenario end to end for th... ([`ade7d65`](https://github.com/zaidwhy/CivilizationOS/commit/ade7d65840003b828dd9e1630738a305cb222cd0))
-- `2026-12-01` **dreamos-college-project** - Add final submission deck with morph transitions ([`b9f340b`](https://github.com/zaidwhy/dreamos-college-project/commit/b9f340b97fa4e680cfb78e3e891a413e921f3afc))
-- `2026-12-01` **dreamos-college-project** - Black book layout: split long tables, full-width figures, spacing after... ([`edc4d81`](https://github.com/zaidwhy/dreamos-college-project/commit/edc4d81c3baf82e28a973e740570f4ce6f10a3d8))
-- `2026-11-30` **dreamos-college-project** - Handoff: solo black book ([`14218d2`](https://github.com/zaidwhy/dreamos-college-project/commit/14218d2c80028c09cd92cd9cbc85f13ebf9d4a94))
-- `2026-11-30` **dreamos-college-project** - Black book: degree name B.Tech IT Honors with Research ([`1912edd`](https://github.com/zaidwhy/dreamos-college-project/commit/1912eddf9d282208f6c3403943aa3b33b5005011))
-- `2026-11-23` **augur** - README: hero image ([`65d11a8`](https://github.com/zaidwhy/augur/commit/65d11a8649cdebb0b4e434f0a07f79c43e7ba01b))
 <!-- ACTIVITY:END -->
 
 ---
@@ -163,7 +163,7 @@ One memory kernel, built once, imported by everything downstream instead of each
 | [CivilizationOS](https://civilization-os-murex.vercel.app) | `200 OK` |
 | [AFTERSHOCK](https://aftershock-qloo.vercel.app) | `200 OK` |
 
-*checked 2026-12-14 18:37 UTC, by the workflow that runs this page*
+*checked 2026-12-15 22:41 UTC, by the workflow that runs this page*
 <!-- STATUS:END -->
 
 ### [CivilizationOS](https://github.com/zaidwhy/CivilizationOS) - a society of agents, and a retrieval method that failed first
