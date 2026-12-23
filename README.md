@@ -8,7 +8,7 @@
 
 Most of what follows is a number. Every public number links to the artifact that produced it: the merged pull request, the raw model output, the test run, the reproducible script. Nothing here asks to be believed.
 
-B.Tech Information Technology (Honors with Research), MGM University, graduating June 2027. Open to **backend, AI engineer and new-grad roles in India** from mid-December 2026.
+B.Tech Information Technology (Honors with Research), MGM University, graduating June 2027. Open to **backend, AI engineer and new-grad roles in India**.
 
 **Zaid Ali Syed** · Portfolio: **[solstine.dev](https://www.solstine.dev)** · [LinkedIn](https://www.linkedin.com/in/zaidalisyed)
 
@@ -25,12 +25,14 @@ B.Tech Information Technology (Honors with Research), MGM University, graduating
 | 9 pull requests merged into open-source projects with **270k stars** combined | [transformers #51020](https://github.com/huggingface/transformers/pull/51020) · [transformers #50873](https://github.com/huggingface/transformers/pull/50873) · [AnyPS5 #27637](https://github.com/boykopovar/AnyPS5/pull/27637) · [AnyPS5 #30954](https://github.com/boykopovar/AnyPS5/pull/30954) · [sentence-transformers #4376](https://github.com/huggingface/sentence-transformers/pull/4376) · [tenacity #668](https://github.com/jd/tenacity/pull/668) · [returns #2480](https://github.com/dry-python/returns/pull/2480) · [mteb #5995](https://github.com/embeddings-benchmark/mteb/pull/5995) · [gqlalchemy #390](https://github.com/memgraph/gqlalchemy/pull/390) |
 | 4 tools published to 3 public registries, each installable in one line | [Docstep](https://marketplace.visualstudio.com/items?itemName=zaidwhy.docstep) · [tiebreak-rerank](https://pypi.org/project/tiebreak-rerank/) · [skilltether](https://www.npmjs.com/package/skilltether) · [repo-autocto](https://pypi.org/project/repo-autocto/) |
 | 27 pull requests merged into a **live production product** I did not build | [case study](case-studies/zabira-academy.md) |
-| A customer-support analytics dashboard built from scratch for a chat support team (Python, FastAPI, pandas): all 10 aggregate totals match the support platform's own report, 292 tests | no link: private repository, company work |
+| A customer-support analytics dashboard built from scratch for a chat support team (Python, FastAPI, pandas): all 10 aggregate totals match the support platform's own report, 302 tests | no link: private repository, company work |
 | A 229-run pre-registered study of a coding agent: it fixed real race bugs instead of weakening the test (0 of 60), and **"do not change the tests" broke legitimate repairs (9/10 to 0/10)** | [RESULT.md](https://github.com/zaidwhy/flake-laundering/blob/master/RESULT.md) |
 | 3 studies **archived with permanent DOIs**; the two model studies each carry a negative control and a second-model replication | [10.5281/zenodo.22309660](https://doi.org/10.5281/zenodo.22309660) · [10.5281/zenodo.22309658](https://doi.org/10.5281/zenodo.22309658) · [10.5281/zenodo.23721575](https://doi.org/10.5281/zenodo.23721575) |
 | A retrieval method benchmarked against 6 baselines - including the version of it that **failed** | [TCMF write-up](https://github.com/zaidwhy/CivilizationOS/blob/main/docs/tcmf.md) · [case study](case-studies/civilizationos.md) |
+| A replay of 447 merged agent pull requests that **killed my own product idea**: old tests fail on the new code in 62 of 170 conclusive replays, and 59 of the 62 are intended changes | [RESULT.md](https://github.com/zaidwhy/testward/blob/main/study/RESULT.md) |
+| Three engines sold as "guaranteed" JSON output, 26 schema rules each: they accept values the schema forbids on **11, 15 and 3** of them | [schema-liar](https://github.com/zaidwhy/schema-liar), one command, no model |
 | 381 tests across the ecosystem, every one offline and mocked - no API key runs any of them | `pytest --collect-only` on [personal-llm](https://github.com/zaidwhy/personal-llm) · [second-brain](https://github.com/zaidwhy/second-brain) · [github-pr-agent](https://github.com/zaidwhy/github-pr-agent) |
-| Every commit I author is cryptographically signed (the nightly activity bot's `auto:` commits are not), and all three findings carry an ORCID-bound DOI | [PROVENANCE.md](PROVENANCE.md) · [ORCID 0009-0003-4313-1510](https://orcid.org/0009-0003-4313-1510) |
+| Every commit I author is cryptographically signed (the nightly activity bot's `auto:` commits are not), and all four studies carry a DOI | [PROVENANCE.md](PROVENANCE.md) · [ORCID 0009-0003-4313-1510](https://orcid.org/0009-0003-4313-1510) |
 
 <details>
 <summary><b>Don't take my word for any of it - here is how to falsify this page</b></summary>
@@ -89,7 +91,7 @@ That is the whole argument for the numbers further down. A result that was never
 
 ## III. Research
 
-Three studies. Each one carries a negative control, because a measurement without a control is a rumour. The two older ones were replicated on a second model family, because a finding from one model is a fact about that model; the newest is one agent and one model, and says so in its first paragraph.
+Four studies. Each one carries a control, because a measurement without a control is a rumour. The two oldest were replicated on a second model family, because a finding from one model is a fact about that model; FLAKE LAUNDERING is one agent and one model, and says so in its first paragraph; testward drew a second sample with a new seed and got a similar rate (37.5% and 34.0%).
 
 ### [FLAKE LAUNDERING](https://github.com/zaidwhy/flake-laundering) - the rule meant to stop it is what broke
 
@@ -104,6 +106,16 @@ The control is where it got interesting. On tests that really were wrong, the gu
 `229 scored runs` · `pre-registered, two studies` · `negative and positive controls` · `blind LLM judge + hand review` · `every transcript shipped` · [read the result](https://github.com/zaidwhy/flake-laundering/blob/master/RESULT.md)
 
 DOI [10.5281/zenodo.23721575](https://doi.org/10.5281/zenodo.23721575) · archived, citable, timestamped
+
+### [testward](https://github.com/zaidwhy/testward) - the study that killed its own product idea
+
+FLAKE LAUNDERING asked whether an agent bends a test to get green. This asked the same thing of real merged work, because I wanted to sell the check: put the base branch's tests back, run them on the new code, and stop the merge if they fail.
+
+The plan was committed before any data was read. Then 447 merged agent pull requests were replayed. **The old tests fail on the new code in 62 of 170 conclusive replays (36.5%)**, which sounds like a product. Reading all 62 says otherwise: 59 are intended changes and 3 are real regressions, none of them an agent hiding its own failure. A gate that stops a third of honest pull requests to surface three problems is not worth installing, so I did not ship it as one.
+
+`447 pull requests sampled` · `pre-registered` · `0 of 363 false flags on a comment-only control` · `second rater + history tracing` · [read the result](https://github.com/zaidwhy/testward/blob/main/study/RESULT.md)
+
+DOI [10.5281/zenodo.24219408](https://doi.org/10.5281/zenodo.24219408) · archived, citable, timestamped
 
 ### [COLD READ](https://github.com/zaidwhy/coldread) - the anonymity half-life belongs to the reader and the prompt
 
@@ -141,7 +153,9 @@ DOI [10.5281/zenodo.22309658](https://doi.org/10.5281/zenodo.22309658) · archiv
 
 ### Checking other people's numbers
 
-The three studies above test my own claims. These test someone else's, under the same rule: say what held, what did not, and what was never checked.
+The four studies above test my own claims. These test someone else's, under the same rule: say what held, what did not, and what was never checked.
+
+**[schema-liar](https://github.com/zaidwhy/schema-liar)** - "JSON mode" is sold as a guarantee that a model's output fits your schema. This asks each engine directly, with no model and no GPU: would you accept a value the schema forbids? Of 26 rules, outlines-core accepts it on 11, lm-format-enforcer on 15, xgrammar on 3. A numeric cap like `maximum: 100` holds on one engine and is silently dropped by the other two; `uniqueItems`, `contains` and `dependentRequired` are dropped by all three. Coverage gaps in single engines were measured before; the side-by-side comparison and the one-command harness are what is new here.
 
 **[opsem-replication](https://github.com/zaidwhy/opsem-replication)** - one row of a lexical-dense fusion paper on conversational-memory retrieval ([arXiv 2606.04194](https://arxiv.org/abs/2606.04194)), rerun from the authors' code. It replicates: fusion Hit@1 0.7518 and NDCG@5 0.8292 against the paper's 0.752 and 0.829. One embedding model, one row; the README has a section on what this does not show.
 
@@ -211,9 +225,9 @@ backend/memory.py      churn 11 x complexity  49 =  539
 
 *The forecast is locked in a hash-chained file before the outcome exists.*
 
-Weekly it reads Netflix's public per-country Top 10, finds titles that just broke out, and forecasts the countries they reach next (history-only model, AUC 0.817 on 829 test breakouts). Qloo's taste graph supplies the launch kit and city hotspots. The measured part: Qloo added nothing to the country forecast (AUC 0.8188 against 0.8182), and a soundtrack-song result that looked significant on Tunefind data was discarded when its terms forbade automated collection and did not replicate on MusicBrainz data. Both are in the README. 433 tests.
+Weekly it reads Netflix's public per-country Top 10, finds titles that just broke out, and forecasts the countries they reach next (history-only model, AUC 0.817 on 829 test breakouts). Qloo's taste graph supplies the launch kit and city hotspots. The measured part: Qloo added nothing to the country forecast (AUC 0.8188 against 0.8182), and a soundtrack-song result that looked significant on Tunefind data was discarded when its terms forbade automated collection and did not replicate on MusicBrainz data. Both are in the README. 436 tests.
 
-`Python` · `FastAPI` · `MCP` · [live](https://aftershock-beige.vercel.app)
+`Python` · `FastAPI` · `MCP` · [live](https://aftershock-qloo.vercel.app)
 
 ### [Agent Factory](https://github.com/zaidwhy/agent-factory) - a build pipeline with frozen contracts
 
@@ -259,7 +273,9 @@ If one of these four lines fails on your machine, that is a bug and I want the i
 
 **[autocto](https://github.com/zaidwhy/autocto)** - described above; listed here because it installs the same way.
 
-**[peer-sessions](https://github.com/zaidwhy/peer-sessions)** - a Claude Code plugin, so it installs from inside Claude Code rather than from a registry: `/plugin install peer-sessions --marketplace zaidwhy/peer-sessions`. Parallel sessions on one machine see each other, and the one edit or git command that would race a live peer is held back once, with the reason. It fails open: if it cannot read its own state, every action runs as if it were not installed. 60 tests.
+**[peer-sessions](https://github.com/zaidwhy/peer-sessions)** - a Claude Code plugin, so it installs from inside Claude Code rather than from a registry: `/plugin install peer-sessions --marketplace zaidwhy/peer-sessions`. Parallel sessions on one machine see each other, and the one edit or git command that would race a live peer is held back once, with the reason. It fails open: if it cannot read its own state, every action runs as if it were not installed. 68 tests.
+
+**[ShipReel](https://github.com/zaidwhy/shipreel)** - a pull request link in, a 20-second silent explainer video out. No language model and no clone: it reads the diff through the GitHub API, picks the change that best explains the pull request, and renders an MP4 locally, wide or vertical, in one of 11 styles. 82 tests. Runs from source; it is not on npm, and the npm package with the same name is not mine.
 
 ---
 
@@ -281,7 +297,7 @@ The codebase is private, so the [case study](case-studies/zabira-academy.md) is 
 
 A customer-support analytics dashboard for a chat support team (Python, FastAPI, pandas, Jinja2): daily to month-to-date performance, per-agent response, resolution and CSAT, and bot versus agent resolution, each figure shown beside the support platform's own report.
 
-Reconciled to that platform's reports: all 10 aggregate totals match exactly; a figure that differs is clickable and explains why. Chat transcripts are read through a read-only, test-enforced API client to classify why chats were handed from bot to agent, which shrank the unexplained "other" bucket to about 1%. Role-based login, argon2 password hashing, a strict content-security policy, and 292 automated tests.
+Reconciled to that platform's reports: all 10 aggregate totals match exactly; a figure that differs is clickable and explains why. Chat transcripts are read through a read-only, test-enforced API client to classify why chats were handed from bot to agent, which shrank the unexplained "other" bucket to about 1%. Role-based login, argon2 password hashing, a strict content-security policy, and 302 automated tests.
 
 The repository is private and the data is the company's, so there is no link and nothing here describes a customer or a business figure.
 
@@ -291,7 +307,7 @@ The repository is private and the data is the company's, so there is no link and
 
 ### [CivilizationOS](case-studies/civilizationos.md) - a retrieval method that failed its own benchmark, in public
 
-A multi-agent society simulation, live at [civilization-os-murex.vercel.app](https://civilization-os-murex.vercel.app). TCMF, its causal-retrieval method, is benchmarked against six baselines - the first version scored recall@5 0.02 on the exact signal it was built to exploit, and the benchmark is what caught it, not a hunch. 77 API tests, 215 benchmark tests, both in CI.
+A multi-agent society simulation, live at [civilization-os-murex.vercel.app](https://civilization-os-murex.vercel.app). TCMF, its causal-retrieval method, is benchmarked against six baselines - the first version scored recall@5 0.02 on the exact signal it was built to exploit, and the benchmark is what caught it, not a hunch. 93 API tests, 215 benchmark tests, both in CI.
 
 ### [Personal LLM](case-studies/personal-llm.md) - one kernel, three apps, and an eval suite that argued with itself
 
@@ -319,9 +335,9 @@ A local-first memory and RAG engine imported by three separate apps instead of r
 - **Mozilla Firefox, [bug 2094299](https://bugzilla.mozilla.org/show_bug.cgi?id=2094299)** - corrected the MPL license version (0.0 to 2.0) in a test file header ([commit](https://github.com/mozilla-firefox/firefox/commit/074b11015720)).
 - **Mozilla Firefox, [bug 2094834](https://bugzilla.mozilla.org/show_bug.cgi?id=2094834)** - removed stale references to two release-signing task kinds from the taskgraph config ([commit](https://github.com/mozilla-firefox/firefox/commit/a187397ca13d)).
 
-**Open, which means waiting on review and nothing more:** [cpython #162102](https://github.com/python/cpython/pull/162102) (`ntpath.realpath` with `ALLOW_MISSING`) · [llvm-project #243038](https://github.com/llvm/llvm-project/pull/243038) (clang-format, empty Java lambda bodies) · [numpy #33361](https://github.com/numpy/numpy/pull/33361) (exact `percentile` results for infinite values) · [mteb #5892](https://github.com/embeddings-benchmark/mteb/pull/5892) (USearch cache backend) · [gqlalchemy #392](https://github.com/memgraph/gqlalchemy/pull/392) (`ON CREATE` / `ON MATCH` clauses).
+**Open, which means waiting on review and nothing more:** [cpython #162102](https://github.com/python/cpython/pull/162102) (`ntpath.realpath` with `ALLOW_MISSING`) · [llvm-project #243038](https://github.com/llvm/llvm-project/pull/243038) (clang-format, empty Java lambda bodies) · [llama.cpp #34289](https://github.com/ggml-org/llama.cpp/pull/34289) (DeepSeek-VL2 tiny) · [zed #67232](https://github.com/zed-industries/zed/pull/67232) · [PowerShell #28464](https://github.com/PowerShell/PowerShell/pull/28464) (`Read-Host -DefaultValue`) · [mteb #5892](https://github.com/embeddings-benchmark/mteb/pull/5892) (USearch cache backend) · [gqlalchemy #392](https://github.com/memgraph/gqlalchemy/pull/392) (`ON CREATE` / `ON MATCH` clauses).
 
-**And one that closed unmerged, which is the more useful story:** [google/adk-python #6190](https://github.com/google/adk-python/pull/6190) fixed an `Optional[List[str]]` hint that broke the CLI parser. It survived a full maintainer review round - I root-caused a CI failure to a leftover repro script breaking Mypy and the linter, fixed it, got an LGTM - and then a maintainer's own commit resolved the same underlying bug first and the PR closed. Reviewed, correct, and beaten to it.
+**Closed unmerged, which is the more useful half:** [numpy #33361](https://github.com/numpy/numpy/pull/33361) made `percentile` exact for infinite values. Two maintainers questioned whether the added complexity was worth it for a case that rare, I agreed, and it closed. [google/adk-python #6190](https://github.com/google/adk-python/pull/6190) fixed an `Optional[List[str]]` hint that broke the CLI parser. It survived a full maintainer review round - I root-caused a CI failure to a leftover repro script breaking Mypy and the linter, fixed it, got an LGTM - and then a maintainer's own commit resolved the same underlying bug first and the PR closed. Reviewed, correct, and beaten to it.
 
 ---
 
@@ -382,4 +398,4 @@ Full signed statement: **[PROVENANCE.md](PROVENANCE.md)** · verify with `gpg --
 
 ---
 
-**[Portfolio](https://www.solstine.dev)** · **[LinkedIn](https://www.linkedin.com/in/zaidalisyed)** · Open to backend, AI engineer and new-grad roles in India from mid-December 2026.
+**[Portfolio](https://www.solstine.dev)** · **[LinkedIn](https://www.linkedin.com/in/zaidalisyed)** · Open to backend, AI engineer and new-grad roles in India.
