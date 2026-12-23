@@ -67,14 +67,14 @@ If any of it does not reproduce, the claim above is wrong and I want to know.
 **Recent activity, pulled live from the repos below every night, not written by hand:**
 
 <!-- ACTIVITY:START -->
+- `2026-12-23` **github-pr-agent** - README: test count is 84 in both places ([`656254f`](https://github.com/zaidwhy/github-pr-agent/commit/656254ffc6e8ac90725c20143c57dde8a0e11e93))
+- `2026-12-23` **second-brain** - README: test count is 116 in both places ([`74f2a3e`](https://github.com/zaidwhy/second-brain/commit/74f2a3eb72c55a0778697668f276859ea25d917c))
 - `2026-12-15` **dreamos-college-project** - Update the cookie crate to 0.18.4 in the Tauri lockfile ([`64347d5`](https://github.com/zaidwhy/dreamos-college-project/commit/64347d5773ef3819398cd313185938f6af72ee40))
 - `2026-12-15` **dreamos-college-project** - Update filelock to the patched 4.3.0 release ([`35aad18`](https://github.com/zaidwhy/dreamos-college-project/commit/35aad1882307ade69ebcdca26044443c0b706e1c))
 - `2026-12-15` **second-brain** - Stop tracking the local venv freeze; requirements.txt is the dependency... ([`c37e4a2`](https://github.com/zaidwhy/second-brain/commit/c37e4a23dd8ba95a0c097052b3145ef9f3513092))
 - `2026-12-15` **resume-job-fit-ai** - Stop tracking the local venv freeze; requirements.txt is the dependency... ([`475ee9c`](https://github.com/zaidwhy/resume-job-fit-ai/commit/475ee9c0c7127f9f8b80f0dc355361fc02ab5c35))
 - `2026-12-15` **CivilizationOS** - Stop tracking the local venv freeze; requirements.txt is the dependency... ([`16cbe26`](https://github.com/zaidwhy/CivilizationOS/commit/16cbe26e861e0558871bc500a47130dfdc2a3470))
 - `2026-12-14` **dreamos-college-project** - Merge pull request #2 from zaidwhy/contribution/titanium-ui-only ([`1ba98d4`](https://github.com/zaidwhy/dreamos-college-project/commit/1ba98d46fc8dd70e5b85d40247b28bc80b45fa15))
-- `2026-12-10` **CivilizationOS** - Log and handoff: SRW mentor review addressed, submission kit, submit 14... ([`9d88909`](https://github.com/zaidwhy/CivilizationOS/commit/9d8890972f12f9ffc083e012fd82c9563e05b21d))
-- `2026-12-10` **CivilizationOS** - tcmfbench: show_example prints one real-text scenario end to end for th... ([`ade7d65`](https://github.com/zaidwhy/CivilizationOS/commit/ade7d65840003b828dd9e1630738a305cb222cd0))
 <!-- ACTIVITY:END -->
 
 ---
@@ -177,7 +177,7 @@ One memory kernel, built once, imported by everything downstream instead of each
 | [CivilizationOS](https://civilization-os-murex.vercel.app) | `200 OK` |
 | [AFTERSHOCK](https://aftershock-qloo.vercel.app) | `200 OK` |
 
-*checked 2026-12-22 09:52 UTC, by the workflow that runs this page*
+*checked 2026-12-23 09:37 UTC, by the workflow that runs this page*
 <!-- STATUS:END -->
 
 ### [CivilizationOS](https://github.com/zaidwhy/CivilizationOS) - a society of agents, and a retrieval method that failed first
