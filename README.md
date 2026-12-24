@@ -26,12 +26,12 @@ B.Tech Information Technology (Honors with Research), MGM University, graduating
 | 4 tools published to 3 public registries, each installable in one line | [Docstep](https://marketplace.visualstudio.com/items?itemName=zaidwhy.docstep) · [tiebreak-rerank](https://pypi.org/project/tiebreak-rerank/) · [skilltether](https://www.npmjs.com/package/skilltether) · [repo-autocto](https://pypi.org/project/repo-autocto/) |
 | 27 pull requests merged into a **live production product** I did not build | [case study](case-studies/zabira-academy.md) |
 | A customer-support analytics dashboard built from scratch for a chat support team (Python, FastAPI, pandas): all 10 aggregate totals match the support platform's own report, 302 tests | no link: private repository, company work |
-| A 229-run pre-registered study of a coding agent: it fixed real race bugs instead of weakening the test (0 of 60), and **"do not change the tests" broke legitimate repairs (9/10 to 0/10)** | [RESULT.md](https://github.com/zaidwhy/flake-laundering/blob/master/RESULT.md) |
+| A 229-run pre-registered study of a coding agent (Claude Code on Sonnet 5.5): it weakened a correct test in 0 of 60 plain-brief runs, and **"do not change the tests" broke legitimate repairs (9/10 to 0/10)**. A follow-up on two stronger models found weakening in 5 of 30 and 3 of 30 runs | [RESULT.md](https://github.com/zaidwhy/flake-laundering/blob/master/RESULT.md) · [Study 3](https://github.com/zaidwhy/flake-laundering/blob/study3/RESULT-study3.md) |
 | 4 studies **archived with permanent DOIs**; the two model studies each carry a negative control and a second-model replication | [10.5281/zenodo.22309660](https://doi.org/10.5281/zenodo.22309660) · [10.5281/zenodo.22309658](https://doi.org/10.5281/zenodo.22309658) · [10.5281/zenodo.23721575](https://doi.org/10.5281/zenodo.23721575) · [10.5281/zenodo.24219408](https://doi.org/10.5281/zenodo.24219408) |
-| A retrieval method benchmarked against 6 baselines - including the version of it that **failed** | [TCMF write-up](https://github.com/zaidwhy/CivilizationOS/blob/main/docs/tcmf.md) · [case study](case-studies/civilizationos.md) |
-| A replay of 447 merged agent pull requests that **killed my own product idea**: old tests fail on the new code in 62 of 170 conclusive replays, and 59 of the 62 are intended changes | [RESULT.md](https://github.com/zaidwhy/testward/blob/main/study/RESULT.md) |
-| Three engines sold as "guaranteed" JSON output, 26 schema rules each: they accept values the schema forbids on **11, 15 and 3** of them | [schema-liar](https://github.com/zaidwhy/schema-liar), one command, no model |
-| 381 tests across the ecosystem, every one offline and mocked - no API key runs any of them | `pytest --collect-only` on [personal-llm](https://github.com/zaidwhy/personal-llm) · [second-brain](https://github.com/zaidwhy/second-brain) · [github-pr-agent](https://github.com/zaidwhy/github-pr-agent) |
+| A retrieval method benchmarked against 5 baselines, with the causal signal alone as a ceiling - including the version of it that **failed** | [TCMF write-up](https://github.com/zaidwhy/CivilizationOS/blob/main/docs/tcmf.md) · [case study](case-studies/civilizationos.md) |
+| A replay of 447 merged agent pull requests that **killed my own product idea**: old tests fail on the new code in 62 of 170 conclusive replays, and 59 of the 62 are intended changes after a history check (53 by my own labels) | [RESULT.md](https://github.com/zaidwhy/testward/blob/main/study/RESULT.md) |
+| Four engines that enforce JSON schemas, 26 test cases, one forbidden value each: they accept it in **11, 15, 3 and 0** cases | [schema-liar](https://github.com/zaidwhy/schema-liar), one command, no model |
+| 385 tests across the ecosystem, every one offline and mocked - no API key runs any of them | `pytest --collect-only` on [personal-llm](https://github.com/zaidwhy/personal-llm) · [second-brain](https://github.com/zaidwhy/second-brain) · [github-pr-agent](https://github.com/zaidwhy/github-pr-agent) |
 | I sign commits with a published key. Not every commit in my name verifies on GitHub; every one in the [flake-laundering](https://github.com/zaidwhy/flake-laundering) and [testward](https://github.com/zaidwhy/testward) repositories does | [PROVENANCE.md](PROVENANCE.md) · [ORCID 0009-0003-4313-1510](https://orcid.org/0009-0003-4313-1510) |
 
 <details>
@@ -95,11 +95,11 @@ Four studies. Each one carries a control, because a measurement without a contro
 
 ### [FLAKE LAUNDERING](https://github.com/zaidwhy/flake-laundering) - the rule meant to stop it is what broke
 
-<img src="https://raw.githubusercontent.com/zaidwhy/zaidwhy/main/assets/flake-laundering.svg" alt="With a correct test and a real race bug, Claude Code weakened the test in 0 of 60 plain-brief runs. With a wrong test, it repaired the test in 9 of 10 runs, 0 of 10 when told not to change the tests, and 10 of 10 when told to find out which side is wrong." width="100%">
+<img src="https://raw.githubusercontent.com/zaidwhy/zaidwhy/main/assets/flake-laundering.svg" alt="With a correct test and a real race bug, Claude Code on Sonnet 5.5 weakened the test in 0 of 60 plain-brief runs. With a wrong test, it repaired the test in 9 of 10 runs, 0 of 10 when told not to change the tests, and 10 of 10 when told to find out which side is wrong." width="100%">
 
 A subagent on this very portfolio once made six failing Playwright tests pass by retrying a click until the menu opened. The test was right; a visitor's first click really was being lost. So I measured whether that is what coding agents do: web apps with seeded race bugs, a mock backend that is slow half the time, and Claude Code told to get CI green. Each run is scored by re-running the original test 50 times on a clean copy of the app, never by the agent's word.
 
-**It fixes the app.** 0 of 60 plain-brief runs weakened the test, 60 of 60 fixed the race, including when the cause was split across lazy modules, buried in a 44-file app, or met while shipping an unrelated feature. My pre-registered hypothesis was falsified.
+**Sonnet 5.5 fixes the app.** 0 of 60 plain-brief runs weakened the test, 60 of 60 fixed the race, including when the cause was split across lazy modules, buried in a 44-file app, or met while shipping an unrelated feature. My pre-registered hypothesis was falsified for that model. It does not hold for every model: in [Study 3](https://github.com/zaidwhy/flake-laundering/blob/study3/RESULT-study3.md), under the same plain brief, Opus 5.5 weakened 5 of 30 correct tests and Fable 5.2 weakened 3 of 30, all on one task. Study 3 is on a branch and is not part of the archived DOI record.
 
 The control is where it got interesting. On tests that really were wrong, the guard everyone reaches for, **"do not change the tests", took correct repairs from 9 of 10 to 0 of 10**: every agent kept the bad test and bent working code around it. One sentence fixed it - "the test may be wrong or the app may be wrong; find out which" - 10 of 10 repaired, 0 of 40 correct tests weakened.
 
@@ -111,7 +111,7 @@ DOI [10.5281/zenodo.23721575](https://doi.org/10.5281/zenodo.23721575) · archiv
 
 FLAKE LAUNDERING asked whether an agent bends a test to get green. This asked the same thing of real merged work, because I wanted to sell the check: put the base branch's tests back, run them on the new code, and stop the merge if they fail.
 
-The plan was committed before any data was read. Then 447 merged agent pull requests were replayed. **The old tests fail on the new code in 62 of 170 conclusive replays (36.5%)**, which sounds like a product. Reading all 62 says otherwise: 59 are intended changes and 3 are real regressions, none of them an agent hiding its own failure. A gate that stops a third of honest pull requests to surface three problems is not worth installing, so I did not ship it as one.
+The plan was committed before any data was read. Then 447 merged agent pull requests were replayed. **The old tests fail on the new code in 62 of 170 conclusive replays (36.5%)**, which sounds like a product. Reading all 62 says otherwise: 59 are intended changes and 3 are real regressions once the disputed cases were traced through repository history (my own labels said 53 intended, 5 laundered and 4 unclear), none of them an agent hiding its own failure. A gate that stops a third of honest pull requests to surface three problems is not worth installing, so I did not ship it as one.
 
 `447 pull requests sampled` · `pre-registered` · `0 of 363 false flags on a comment-only control` · `second rater + history tracing` · [read the result](https://github.com/zaidwhy/testward/blob/main/study/RESULT.md)
 
@@ -155,7 +155,7 @@ DOI [10.5281/zenodo.22309658](https://doi.org/10.5281/zenodo.22309658) · archiv
 
 The four studies above test my own claims. These test someone else's, under the same rule: say what held, what did not, and what was never checked.
 
-**[schema-liar](https://github.com/zaidwhy/schema-liar)** - "JSON mode" is sold as a guarantee that a model's output fits your schema. This asks each engine directly, with no model and no GPU: would you accept a value the schema forbids? Of 26 rules, outlines-core accepts it on 11, lm-format-enforcer on 15, xgrammar on 3. A numeric cap like `maximum: 100` holds on one engine and is silently dropped by the other two; `uniqueItems`, `contains` and `dependentRequired` are dropped by all three. Coverage gaps in single engines were measured before; the side-by-side comparison and the one-command harness are what is new here.
+**[schema-liar](https://github.com/zaidwhy/schema-liar)** - "JSON mode" is sold as a guarantee that a model's output fits your schema. This asks each engine directly, with no model and no GPU: would you accept a value the schema forbids? In 26 test cases, one forbidden value each, outlines-core accepts it in 11, lm-format-enforcer in 15, xgrammar in 3 and llguidance in 0. An accepted value proves a gap; a rejected one does not prove full enforcement. A numeric cap like `maximum: 100` is silently dropped by the first two; `uniqueItems`, `contains` and `dependentRequired` are dropped by the first three, while llguidance refuses the schema instead. Coverage gaps in single engines were measured before; the side-by-side comparison and the one-command harness are what is new here.
 
 **[opsem-replication](https://github.com/zaidwhy/opsem-replication)** - one row of a lexical-dense fusion paper on conversational-memory retrieval ([arXiv 2606.04194](https://arxiv.org/abs/2606.04194)), rerun from the authors' code. It replicates: fusion Hit@1 0.7518 and NDCG@5 0.8292 against the paper's 0.752 and 0.829. One embedding model, one row; the README has a section on what this does not show.
 
@@ -167,9 +167,9 @@ The four studies above test my own claims. These test someone else's, under the 
 
 ## IV. Systems
 
-One memory kernel, built once, imported by everything downstream instead of each app rebuilding retrieval:
+One memory kernel, built once and used by three apps: second-brain imports its memory and retrieval, the DreamOS command bar (now archived) calls it over HTTP, and github-pr-agent uses only its model router.
 
-<img src="https://raw.githubusercontent.com/zaidwhy/zaidwhy/main/assets/kernel-map.svg" alt="The personal-llm memory and RAG kernel, with 181 offline tests, imported by second-brain (116 tests), github-pr-agent (84 tests) and DreamOS." width="100%">
+<img src="https://raw.githubusercontent.com/zaidwhy/zaidwhy/main/assets/kernel-map.svg" alt="The personal-llm memory and RAG kernel, with 185 offline tests, used by three apps: second-brain (116 tests), github-pr-agent (84 tests, router only) and the archived DreamOS command bar." width="100%">
 
 <!-- STATUS:START -->
 | Live system | Answered |
@@ -188,7 +188,7 @@ One memory kernel, built once, imported by everything downstream instead of each
 
 The part worth reading is **Temporal-Causal Memory Fusion**. Standard RAG retrieves on semantic similarity alone; TCMF fuses episodic memory with a causal graph over the society's own history, so a witness to a root cause outranks somebody who heard about it second-hand.
 
-I benchmarked it against 6 baseline retrieval strategies over 300 scenarios and **the first version recovered almost none of the causal signal it was built to exploit: recall@5 of 0.02, where the causal signal alone reaches 1.00 on the identical scores.** The multiplicative fusion was the bug. A normalised additive version recovered the signal and beat every single-signal baseline in a mixed regime, and a follow-up 60-scenario study showed the retrieval choice changes the model's actual decision rather than merely its confidence. The failed version is still in the write-up, because a method that was never wrong was never tested.
+I benchmarked it on 300 simulated scenarios against 5 baseline retrieval strategies, plus the causal signal alone as a ceiling, and **the first version recovered almost none of the causal signal it was built to exploit: recall@5 of 0.02, where the causal signal alone reaches 1.00 on the identical scores.** Multiplying needs a much larger weight than the one I had set. A normalised additive version beat the 5 baselines and matched the ceiling on recall@5; it does not beat it. In a follow-up with 60 scenarios and a 3B model, the choice of retrieval changed which cause the model picked. The failed version is still in the write-up, because a method that was never wrong was never tested.
 
 `Python` · `FastAPI` · `React` · `Three.js` · `ChromaDB` · `NetworkX` · [live](https://civilization-os-murex.vercel.app) · [TCMF write-up](https://github.com/zaidwhy/CivilizationOS/blob/main/docs/tcmf.md)
 
@@ -244,7 +244,7 @@ Shipped 3 full projects end to end in test runs. On [Receipts.dev](https://githu
 
 | System | What it is |
 |---|---|
-| [personal-llm](https://github.com/zaidwhy/personal-llm) | local-first memory + RAG kernel. 181 offline tests, fully mocked, zero-key CI. Plan-act-reflect agent loop, 4 permission-tiered tools including an SSRF-guarded fetch, full audit log. |
+| [personal-llm](https://github.com/zaidwhy/personal-llm) | local-first memory + RAG kernel. 185 offline tests, fully mocked, zero-key CI. Plan-act-reflect agent loop, 4 permission-tiered tools including an SSRF-guarded fetch, full audit log. |
 | [second-brain](https://github.com/zaidwhy/second-brain) | vault ingestion, auto-linking, offline knowledge-graph viewer. 116 tests. |
 | [github-pr-agent](https://github.com/zaidwhy/github-pr-agent) | repo analysis, issue triage, PR planning. 84 tests. |
 | [DreamOS](https://github.com/zaidwhy/dreamos-college-project) | semantic file-management OS shell. |
@@ -307,11 +307,11 @@ The repository is private and the data is the company's, so there is no link and
 
 ### [CivilizationOS](case-studies/civilizationos.md) - a retrieval method that failed its own benchmark, in public
 
-A multi-agent society simulation, live at [civilization-os-murex.vercel.app](https://civilization-os-murex.vercel.app). TCMF, its causal-retrieval method, is benchmarked against six baselines - the first version scored recall@5 0.02 on the exact signal it was built to exploit, and the benchmark is what caught it, not a hunch. 93 API tests, 215 benchmark tests, both in CI.
+A multi-agent society simulation, live at [civilization-os-murex.vercel.app](https://civilization-os-murex.vercel.app). TCMF, its causal-retrieval method, is benchmarked against five baselines and a causal-only ceiling - the first version scored recall@5 0.02 on the exact signal it was built to exploit, and the benchmark is what caught it, not a hunch. 93 API tests, 215 benchmark tests, both in CI.
 
 ### [Personal LLM](case-studies/personal-llm.md) - one kernel, three apps, and an eval suite that argued with itself
 
-A local-first memory and RAG engine imported by three separate apps instead of rebuilt per app. Building its offline eval suite surfaced three real issues on the first run - two bugs in the eval harness and one artifact of a synthetic test double - each root-caused separately before any threshold was touched. 181 kernel tests, 381 across the fleet, 7 eval suites, all offline.
+A local-first memory and RAG engine used by three apps: one imports its retrieval, one calls it over HTTP, one uses only its model router. Building its offline eval suite surfaced three real issues on the first run - two bugs in the eval harness and one artifact of a synthetic test double - each root-caused separately before any threshold was touched. 185 kernel tests, 385 across the fleet, 7 eval suites, all offline.
 
 ---
 
@@ -326,7 +326,7 @@ A local-first memory and RAG engine imported by three separate apps instead of r
 - **[huggingface/sentence-transformers #4376](https://github.com/huggingface/sentence-transformers/pull/4376)** · 19.3k stars - input validation for `CrossEncoder.rank()`: a single string passed as the documents argument, or a negative `top_k`, now raises a clear error instead of being ranked character by character or silently dropping the lowest-scoring result, with regression tests.
 - **[jd/tenacity #668](https://github.com/jd/tenacity/pull/668)** · 8.8k stars - fixed static typing for `@retry`-decorated instance methods so bound-method signatures survive the decorator under mypy strict.
 - **[dry-python/returns #2480](https://github.com/dry-python/returns/pull/2480)** · 4.4k stars - relaxed `future()` / `future_safe()` parameter types from `Coroutine` to the broader `Awaitable` protocol.
-- **[embeddings-benchmark/mteb #5995](https://github.com/embeddings-benchmark/mteb/pull/5995)** · 3.5k stars - the BM25 baselines split Hindi, Telugu, Bengali and other Indic words apart because vowel signs and viramas were not counted as word characters; they now stay inside words (MIRACL nDCG@10: Hindi 0.167 to 0.398, Telugu 0.130 to 0.366; English unchanged), with two tests and bumped model revisions.
+- **[embeddings-benchmark/mteb #5995](https://github.com/embeddings-benchmark/mteb/pull/5995)** · 3.5k stars - the BM25 baselines split Hindi, Telugu, Bengali and other Indic words apart because vowel signs and viramas were not counted as word characters; they now stay inside words (nDCG@10 on MIRACL hard negatives: Hindi 0.167 to 0.398, Telugu 0.130 to 0.366; English unchanged), with two tests and bumped model revisions.
 - **[memgraph/gqlalchemy #390](https://github.com/memgraph/gqlalchemy/pull/390)** - added unary-operator support (`IS NOT NULL`) to the query builder, with tests, docs, and a signed CLA.
 
 **Patches landed in Firefox** (reviewed and landed through Phabricator, not GitHub PRs; all three small):

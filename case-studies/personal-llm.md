@@ -1,8 +1,8 @@
 # Case study: one kernel, three apps, and an eval suite that argues with itself
 
 **A local-first memory and retrieval-augmented-generation engine, built once and
-imported by three separate applications instead of being rebuilt for each. 181 offline tests on
-the kernel itself, 381 across the three apps that depend on it, and a seven-suite offline
+used by three apps. 185 offline tests on the kernel itself, 385 together with second-brain and
+github-pr-agent, and a seven-suite offline
 eval harness whose first honest result was that its own test fixture was wrong - not the
 kernel.**
 
@@ -16,9 +16,10 @@ Ingest notes, markdown, or PDFs; retrieve them ranked by similarity, importance,
 recency; answer questions grounded in what was actually ingested, with citations - and an
 honest "I don't have this in memory" instead of a guess when nothing qualifies. The
 engine is UI-agnostic: a CLI, a FastAPI gateway, and a Streamlit chat interface are all
-thin clients over the same `Engine` object, and two other projects in the same fleet
-(second-brain, a knowledge-graph layer; github-pr-agent, a PR-triage tool) import the
-kernel directly rather than reimplementing memory and retrieval.
+thin clients over the same `Engine` object, and three apps use it:
+second-brain, a knowledge-graph layer, imports its memory and retrieval; the DreamOS command
+bar, now archived, called it over HTTP; github-pr-agent, a PR-triage tool, imports only its
+model router.
 
 ---
 
@@ -87,7 +88,7 @@ green result mean something.
 
 | | |
 |---|---|
-| Kernel tests | 181 offline (381 across the three apps that import it) |
+| Kernel tests | 185 offline (385 with second-brain and github-pr-agent) |
 | Eval suites | 7, all passing, fully deterministic |
 | Correctness / retrieval / refusal | 100% / 100% recall@1 & @3 / 100% |
 | Hallucination violations | 0 |

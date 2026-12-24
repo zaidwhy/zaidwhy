@@ -1,7 +1,7 @@
 # Case study: a retrieval method that failed its own benchmark, in public
 
 **A multi-agent society simulation with a named retrieval method (TCMF), benchmarked against
-six baselines - and the headline finding is that the first version of that method scored
+five baselines and a causal-only ceiling - and the headline finding is that the first version of that method scored
 0.02 recall on the exact signal it was built to exploit, where the signal alone reaches
 1.00. The fix, the benchmark, and the correction are all in the repository.**
 
@@ -37,20 +37,20 @@ The first version combined them multiplicatively:
 `episodic_score x (1 + lambda x causal_boost)`.
 
 It looked reasonable. It also scored **recall@5 of 0.02** on the exact causal-ancestor
-retrieval task it was designed for, in a benchmark run against six baselines over 300
-scenarios - where the causal signal alone, unfused, reaches 1.00. The reason is simple
-once you see it: a root-cause memory is often semantically *distant* from the crisis it
-eventually caused. Its episodic score is near zero. Multiplying a near-zero base by any
-boost, however large, stays near zero. The fusion could never lift the memory that
-mattered most.
+retrieval task it was designed for, in a benchmark run against five baselines over 300
+simulated scenarios - where the causal signal alone, unfused, reaches 1.00. A root-cause
+memory is often semantically *distant* from the crisis it eventually caused, so its
+episodic score is low, and the weight I had set was too small to lift it. My first
+explanation, that no boost could ever lift it, was wrong: a much larger multiplicative
+weight works too, but it has to be tuned.
 
 The fix was additive, not multiplicative: `normalize(episodic_score) + lambda x
 causal_boost`, with episodic scores min-max normalized across the candidate pool so the
-causal term can actually compete instead of being crushed by it. That recovered the
-signal in full. Both versions, the failure and the fix, are in
+causal term can actually compete instead of being crushed by it. That beat the
+five baselines and matched the causal signal alone on recall@5. Both versions, the failure and the fix, are in
 [`docs/tcmf.md`](https://github.com/zaidwhy/CivilizationOS/blob/main/docs/tcmf.md) and
 benchmarked in [`research/tcmf_paper/`](https://github.com/zaidwhy/CivilizationOS/tree/main/research/tcmf_paper)
-(152 tests, running in CI).
+(215 tests, running in CI).
 
 I did not discover this by inspection. I discovered it by building the benchmark first
 and then reading what it said, which is the only way a wrong formula that "looks right"
@@ -103,8 +103,8 @@ including failure modes and what would need to change to scale past a demo, in
 
 | | |
 |---|---|
-| Backend tests | 76 |
-| Benchmark tests (TCMF vs. 6 baselines, 300 scenarios) | 152 |
+| Backend tests | 93 |
+| Benchmark tests (TCMF vs. 5 baselines and a ceiling, 300 scenarios) | 215 |
 | The bug the benchmark caught | recall@5 0.02 vs. 1.00 (multiplicative vs. additive fusion) |
 | Deploy | Vercel (frontend) + Render (API, free tier) |
 | Cost in local development | $0 (Ollama only) |
