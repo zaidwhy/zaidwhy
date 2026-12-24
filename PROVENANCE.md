@@ -12,13 +12,13 @@ ORCID    0009-0003-4313-1510   https://orcid.org/0009-0003-4313-1510
 ed25519  EFE9 4832 B2B9 80D9 B583  91F2 8FAA BCC1 B1AC 09E5
 ```
 
-The ORCID iD is a permanent identifier bound to me personally and is the authoritative record of what I have authored. The signing key below covers everything in these repositories.
+The ORCID iD is a permanent identifier bound to me personally and is the authoritative record of what I have authored.
 
 The public key is in this repository as [`zaid-pubkey.txt`](zaid-pubkey.txt).
 
 ## What is signed
 
-- **Commits.** Every commit I author is signed with the key above, and GitHub shows them as *Verified*. The one exception is the nightly activity bot (`github-actions[bot]`), whose `auto:` commits only refresh the activity list and are unsigned. A commit in my name that is neither signed nor from that bot was not made by me.
+- **Commits.** I sign commits with the key above, and GitHub shows those as *Verified* when the commit email matches the key. Not every commit in my name does: some are unsigned, and some are signed but carry an email or a key GitHub cannot match. The nightly activity bot (`github-actions[bot]`) makes unsigned `auto:` commits that only refresh the activity list. A missing badge is therefore not proof that a commit is not mine; a *Verified* one is the check to rely on.
 - **This statement.** [`PROVENANCE.sig.txt`](PROVENANCE.sig.txt) is a clear-signed authorship assertion covering the artwork and research listed in it.
 
 ## How to verify
