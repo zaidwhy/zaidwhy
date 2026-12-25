@@ -37,7 +37,7 @@
 <line x1="102" y1="95" x2="522" y2="95" stroke="#ff4f9a" stroke-width="1.1" stroke-opacity="0.9" stroke-dasharray="420" stroke-dashoffset="0">
 <animate attributeName="stroke-dashoffset" from="420" to="0" dur="0.7s" begin="0.2s" fill="freeze"/>
 </line>
-<text x="104" y="118" fill="#fafafa" font-size="12">v1 scored 0.02 where the oracle scores 1.00. Multiplicative fusion was the bug; additive fixed it.</text>
+<text x="104" y="118" fill="#fafafa" font-size="12">v1 scored 0.02 where the oracle scores 1.00. The weight was the bug; additive fixed it.</text>
 <text x="830" y="99" fill="#c4c4c4" font-size="10" letter-spacing="1.2" text-anchor="end">CivilizationOS</text>
 
 <rect x="70" y="154" width="7" height="7" fill="#ff4f9a"/>
@@ -45,7 +45,7 @@
 <line x1="102" y1="157" x2="601" y2="157" stroke="#ff4f9a" stroke-width="1.1" stroke-opacity="0.9" stroke-dasharray="499" stroke-dashoffset="0">
 <animate attributeName="stroke-dashoffset" from="499" to="0" dur="0.7s" begin="0.8s" fill="freeze"/>
 </line>
-<text x="104" y="180" fill="#fafafa" font-size="12">Phase 0 killed the programme. The 1938 model thinks it is 1899, which is the better finding.</text>
+<text x="104" y="180" fill="#fafafa" font-size="12">Phase 0 killed the programme. The 1930 model thinks it is 1850, which is the better finding.</text>
 <text x="830" y="161" fill="#c4c4c4" font-size="10" letter-spacing="1.2" text-anchor="end">AUGUR</text>
 
 <rect x="70" y="216" width="7" height="7" fill="#ff4f9a"/>

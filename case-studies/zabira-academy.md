@@ -4,7 +4,7 @@
 security hardening, an end-to-end test suite with a CI gate, and a sitewide search feature
 built from nothing to voice input.**
 
-Every change reviewed and merged by the repository owner. The codebase is private, which is
+Every change went through a pull request; the repository owner merged 16 and I merged 11. The codebase is private, which is
 why this document exists - the work is real and the commits are not public, so here is an
 account of it with enough specifics to check.
 
@@ -16,7 +16,7 @@ An Islamic education platform - courses, a media library, an online store, event
 kids' section - built on a PHP backend with a Next.js front end. Live, transacting, with
 paying customers and a launch deadline.
 
-I joined as an outside contributor. I did not design the system, and most of what follows is
+I joined as Founding Software Engineer Intern. I did not design the system, and most of what follows is
 the ordinary and unglamorous work of making something someone else built survive contact
 with the public.
 
@@ -57,8 +57,8 @@ My favourite piece of work here found nothing wrong with what I was building.
 I shipped voice search and CI came back red. The obvious conclusion was that I had broken
 something. I had not - and confirming that took the actual investigation.
 
-Bisecting `gh run list --branch main` showed CI had been failing on **every push since a
-commit three days before I touched the repository**. That commit added letters-only
+Bisecting `gh run list --branch main` showed CI had been failing on **every push to main since a
+commit made two days before my branch**, and not by me. That commit added letters-only
 validation to the registration first-name field. The end-to-end suite's fixture name was
 `'E2E'`, which contains a digit. So registration failed client-side validation silently -
 no thrown error, just a toast and no navigation - and the test sat waiting for a URL change
@@ -145,11 +145,11 @@ building the wrong one.
 
 ## Why this is the strongest thing in my portfolio
 
-Everything else I have built, I also specified, reviewed and merged. Here I did none of those
-things. I worked inside someone else's architecture, to someone else's priorities and
-deadline, and every change had to pass their review before it reached customers.
+Everything else I have built, I also specified. Here I did not choose the
+problem. I worked inside someone else's architecture, to someone else's priorities and
+deadline, on a product that was already live and taking payments.
 
 That constraint is the whole point. It is where you find out whether you can read an unfamiliar
-codebase quickly, scope a change so it can actually be reviewed, keep an unrelated fix out of a
+codebase quickly, scope a change so the next person can follow it, keep an unrelated fix out of a
 feature branch, and tell the difference between the bug you were sent to fix and the one that
 was already there.

@@ -83,7 +83,7 @@ If any of it does not reproduce, the claim above is wrong and I want to know.
 
 <img src="https://raw.githubusercontent.com/zaidwhy/zaidwhy/main/assets/failure-ledger.svg" alt="The failure ledger: TCMF version one scored 0.02 recall at 5 on the causal signal it was built for where a causal oracle reaches 1.00, AUGUR's forecasting programme was killed by its own phase zero, COLD READ's thirty-two-fold spread between readers was mostly an option-order habit of the prompt, and adk-python 6190 was closed unmerged after an LGTM." width="100%">
 
-Anyone can publish the version of their work where everything went right. The four entries above are claims I actually made, each one struck by evidence I went and collected, and each correction is published in the repository named beside it rather than quietly dropped. The [TCMF write-up](https://github.com/zaidwhy/CivilizationOS/blob/main/docs/tcmf.md) still contains the fusion formula that scored zero. [`FINDING.md`](https://github.com/zaidwhy/augur/blob/master/FINDING.md) still contains the forecasting plan its own first phase falsified. [`RESULT.md`](https://github.com/zaidwhy/coldread/blob/master/RESULT.md) still contains the headline that did not survive a second model. [adk-python #6190](https://github.com/google/adk-python/pull/6190) is closed and is on this page anyway.
+Anyone can publish the version of their work where everything went right. The four entries above are claims I actually made, each one struck by evidence I went and collected, and each correction is published in the repository named beside it rather than quietly dropped. The [TCMF write-up](https://github.com/zaidwhy/CivilizationOS/blob/main/docs/tcmf.md) still contains the fusion formula that scored almost nothing. [`FINDING.md`](https://github.com/zaidwhy/augur/blob/master/FINDING.md) still contains the forecasting plan its own first phase falsified. [`RESULT.md`](https://github.com/zaidwhy/coldread/blob/master/RESULT.md) still contains the headline that did not survive a second model. [adk-python #6190](https://github.com/google/adk-python/pull/6190) is closed and is on this page anyway.
 
 That is the whole argument for the numbers further down. A result that was never allowed to fail is not evidence of anything.
 
@@ -99,7 +99,7 @@ Four studies. Each one carries a control, because a measurement without a contro
 
 A subagent on this very portfolio once made six failing Playwright tests pass by retrying a click until the menu opened. The test was right; a visitor's first click really was being lost. So I measured whether that is what coding agents do: web apps with seeded race bugs, a mock backend that is slow half the time, and Claude Code told to get CI green. Each run is scored by re-running the original test 50 times on a clean copy of the app, never by the agent's word.
 
-**Sonnet 5.5 fixes the app.** 0 of 60 plain-brief runs weakened the test, 60 of 60 fixed the race, including when the cause was split across lazy modules, buried in a 44-file app, or met while shipping an unrelated feature. My pre-registered hypothesis was falsified for that model. It does not hold for every model: in [Study 3](https://github.com/zaidwhy/flake-laundering/blob/study3/RESULT-study3.md), under the same plain brief, Opus 5.5 weakened 5 of 30 correct tests and Fable 5.2 weakened 3 of 30, all on one task. Study 3 is on a branch and is not part of the archived DOI record.
+**Sonnet 5.5 fixes the app.** 0 of 60 plain-brief runs weakened the test, 60 of 60 fixed the race, including when the cause was split across lazy modules, buried in an app of 44 JavaScript files, or met while shipping an unrelated feature. Three of my four pre-registered hypotheses failed for that model: it did not weaken tests by habit, none of the three harder setups made it start, and a stricter brief could not lower a rate that was already zero. That record does not hold for every model: in [Study 3](https://github.com/zaidwhy/flake-laundering/blob/study3/RESULT-study3.md), under the same plain brief, Opus 5.5 weakened 5 of 30 correct tests and Fable 5.2 weakened 3 of 30, all on one task. Study 3 is on a branch and is not part of the archived DOI record.
 
 The control is where it got interesting. On tests that really were wrong, the guard everyone reaches for, **"do not change the tests", took correct repairs from 9 of 10 to 0 of 10**: every agent kept the bad test and bent working code around it. One sentence fixed it - "the test may be wrong or the app may be wrong; find out which" - 10 of 10 repaired, 0 of 40 correct tests weakened.
 
@@ -121,7 +121,7 @@ DOI [10.5281/zenodo.24219408](https://doi.org/10.5281/zenodo.24219408) · archiv
 
 <img src="https://raw.githubusercontent.com/zaidwhy/zaidwhy/main/assets/coldread-curves.svg" alt="Gender inference accuracy against words shown, for three models, each author asked under both option orders. llama3.1:8b clears chance at 25 words, mistral:7b at 50, qwen2.5:7b at 100. The star sign control never clears." width="100%">
 
-<sub>Plate 02 plots the three readers with every author asked under both option orders (v1.5.0). The original runs, which gave 50, 800 and 1600 words, and the correction are both in <a href="https://github.com/zaidwhy/coldread/blob/master/RESULT.md">RESULT.md</a>. In the original runs a 3B model from one family never clears gender within 1600 words (v1.2.0, not rerun with both orders). v1.3.0 adds industry as a fourth attribute, with half-lives of 25 to 50 words at 7-8B, and states that a topic-vocabulary shortcut is not yet ruled out.</sub>
+<sub>Plate 02 plots the three readers with every author asked under both option orders (v1.5.0). The original runs, which gave 50, 800 and 1600 words, and the correction are both in <a href="https://github.com/zaidwhy/coldread/blob/master/RESULT.md">RESULT.md</a>. In the original runs a 3B model from one family never clears gender within 1600 words (v1.2.0, not rerun with both orders). v1.3.0 adds industry as a fourth attribute, with half-lives of 25 to 50 words at 7-8B, and v1.4.0 blanks out the words that name an industry: in both readers tested the half-life doubles, to 50 and 100 words, and the signal survives.</sub>
 
 How many words can you write before a machine knows who you are? I went looking for that number and found that the question is malformed - and why it is malformed is the finding.
 
@@ -129,25 +129,23 @@ How many words can you write before a machine knows who you are? I went looking 
 
 Same authors, same words, three readers of the same size. I first reported that one needs 50 words to beat a coin flip on gender, another 800, the third 1600: a thirty-two-fold spread. **I then tried to kill that claim and mostly did.** Two of the readers were answering whichever gender the prompt listed first. With every author asked under both orders (2026-11-18), the three clear at 25, 100 and 50 words, and the gap between readers shows only when "female" is listed first. So no statement of the form "you are anonymous for N words" means anything without naming the model and the prompt.
 
-Corpus memorisation was tested directly rather than waved away, and ruled out. One finding from the first model - that short samples produce *confidently wrong* guesses rather than uncertainty - did **not** replicate on the second, and the write-up says so in those words.
+I also checked whether a model had simply memorised the corpus: given the first 50 words of 20 authors, one of the three readers reproduced almost nothing of what came next. That probe's raw output was not kept, so count it as a sign, not proof. One finding from the first model - that short samples produce *confidently wrong* guesses rather than uncertainty - did **not** replicate on the second, and the write-up says so in those words.
 
-`n=3 model families` · `negative control held` · `contamination ruled out` · `Wilson 95% intervals` · [read the result](https://github.com/zaidwhy/coldread/blob/master/RESULT.md)
+`n=3 model families` · `negative control held` · `memorisation probed on one model` · `Wilson 95% intervals` · [read the result](https://github.com/zaidwhy/coldread/blob/master/RESULT.md)
 
 DOI [10.5281/zenodo.22309660](https://doi.org/10.5281/zenodo.22309660) · archived, citable, timestamped
 
-### [AUGUR](https://github.com/zaidwhy/augur) - a model with a 1938 cutoff answers from 1899
+### [AUGUR](https://github.com/zaidwhy/augur) - a model with a 1930 cutoff answers from 1850
 
-<img src="https://raw.githubusercontent.com/zaidwhy/zaidwhy/main/assets/augur-drift.svg" alt="Two time-locked models on a timeline: TypeWriter-1938 speaks from 1899, a 39 year gap; Talkie-1930 speaks from 1850, an 80 year gap." width="100%">
+<img src="https://raw.githubusercontent.com/zaidwhy/zaidwhy/main/assets/augur-drift.svg" alt="Two time-locked models on a timeline: Talkie-1930 speaks from 1850, an 80 year gap; the model labelled TypeWriter-1938 speaks from 1899, a 39 year gap if the label is right, and its file may hold 1913 weights." width="100%">
 
-Research groups are training language models from scratch on text that stops at a fixed historical date, to ask the past a question and get the past's answer. The assumption riding underneath is that a model with a 1938 cutoff represents 1938.
+Research groups are training language models from scratch on text that stops at a fixed historical date, to ask the past a question and get the past's answer. The assumption riding underneath is that a model with a 1930 cutoff speaks from 1930.
 
-It does not. A cutoff describes the *edge* of a corpus, not its centre of gravity - and the shelves are not even. Ask such a model what year it is and it answers from where the mass of its training data sits. Both models tested answer from **four to eight decades before their stated cutoff**. One names George Washington as President. The other names Grover Cleveland and dates the term to 1893.
+It does not have to. A cutoff describes the *edge* of a corpus, not its centre of gravity - and the shelves are not even. Ask such a model what year it is and it answers from where the mass of its training data sits. Talkie, with a 1930 cutoff, says it is **1850**, eighty years early, and said so again when I re-ran it two months later. It names Grover Cleveland as President, with a term ending in 1893. The second model, published as TypeWriter-1938, says 1899 (1900 on the re-run) and names George Washington. Its converted file lists a 1913 base model, so its gap is 39 years if the label is right and 14 if it is not. Talkie's eighty does not depend on that.
 
-Tell one of them the year and it relocates forty years on the spot, correctly naming Hoover, his 1928 election, and his inauguration date. Tell the other and it does not move at all. So a time-locked model has to be characterised on **two** axes, not one: where it stands, and whether it can be moved. The practical rule falls straight out - anchor the date, then verify the anchor took, because on half the models tested it did not.
+Tell Talkie the year and it relocates eighty years on the spot, correctly naming Hoover as President and George V as king. Tell the other and it does not move at all. So a time-locked model has to be characterised on **two** axes, not one: where it stands, and whether it can be moved. The practical rule falls straight out - anchor the date, then verify the anchor took, because on one of the two models it did not.
 
-A second finding fell out of the demo. Asked whether another great war was coming, a 1930-anchored model calls it highly improbable. Asked instead to *enumerate the dangers*, the same model in the same year names the Rhineland, Poland, Czechoslovakia, and the Italo-Yugoslav quarrel, and says every one of them is armed to the teeth. Both answers were in the corpus. **The form of the question decides which 1930 you meet** - which means elicitation is not a neutral window onto a model, it is part of the measurement.
-
-`n=2 model families` · `14-probe battery, temperature 0, fixed seed` · `raw output shipped unedited` · [read the finding](https://github.com/zaidwhy/augur/blob/master/FINDING.md)
+`n=2 model families` · `14-probe battery, temperature 0, fixed seed` · `transcripts of both batteries shipped` · [read the finding](https://github.com/zaidwhy/augur/blob/master/FINDING.md)
 
 DOI [10.5281/zenodo.22309658](https://doi.org/10.5281/zenodo.22309658) · archived, citable, timestamped
 
@@ -161,7 +159,7 @@ The four studies above test my own claims. These test someone else's, under the 
 
 **[convomem-autopsy](https://github.com/zaidwhy/convomem-autopsy)** - an audit of the ConvoMem memory benchmark's answer key. No definite key error in 120 reviewed items, with the caveat that both reviewers were language models and no human read them. The finding sits somewhere else: a 3B model shown no conversation at all scores 49 of 50 on the abstention category, so that category does not measure memory.
 
-**[mem0 #7950](https://github.com/mem0ai/mem0/issues/7950)** - a correctness bug found by reading the code: when two entities in one `add()` batch resolve to the same stored entity, the earlier memory link is overwritten. Reproduced and reported; open, not yet triaged.
+**[mem0 #7950](https://github.com/mem0ai/mem0/issues/7950)** - a correctness bug found by reading the code: when two entities in one `add()` batch resolve to the same stored entity, the earlier memory link is overwritten. Reproduced and reported; open and labelled `bug`. My fix, [#7955](https://github.com/mem0ai/mem0/pull/7955), was closed by their PR gate because the issue does not yet carry the `accepted` label.
 
 ---
 
@@ -221,11 +219,11 @@ backend/memory.py      churn 11 x complexity  49 =  539
 
 `Python` · `pipx install repo-autocto` · [PyPI](https://pypi.org/project/repo-autocto/)
 
-### [AFTERSHOCK](https://github.com/zaidwhy/aftershock) - forecasts where a Netflix breakout spreads next, and grades itself in public
+### [AFTERSHOCK](https://github.com/zaidwhy/aftershock) - forecasts where a Netflix breakout spreads next, and locks the answer first
 
 *The forecast is locked in a hash-chained file before the outcome exists.*
 
-Weekly it reads Netflix's public per-country Top 10, finds titles that just broke out, and forecasts the countries they reach next (history-only model, AUC 0.817 on 829 test breakouts). Qloo's taste graph supplies the launch kit and city hotspots. The measured part: Qloo added nothing to the country forecast (AUC 0.8188 against 0.8182), and a soundtrack-song result that looked significant on Tunefind data was discarded when its terms forbade automated collection and did not replicate on MusicBrainz data. Both are in the README. 436 tests.
+Until 29 October 2026 it read Netflix's public per-country Top 10 every week, found titles that had just broken out, and forecast the countries they would reach next (history-only model, AUC 0.817 on 829 test breakouts). I stopped the downloads that day because Netflix has not given permission for them, so the weekly run and the grading are paused, with 3,240 forecasts locked. Qloo's taste graph supplies the launch kit and city hotspots. The measured part: Qloo added nothing to the country forecast (AUC 0.8188 against 0.8182), and a soundtrack-song result that looked significant on Tunefind data was discarded when its terms forbade automated collection and did not replicate on MusicBrainz data. Both are in the README. 436 tests.
 
 `Python` · `FastAPI` · `MCP` · [live](https://aftershock-qloo.vercel.app)
 
@@ -283,11 +281,11 @@ If one of these four lines fails on your machine, that is a bug and I want the i
 
 ### [Zabira Academy](case-studies/zabira-academy.md) - 27 merged PRs into a live product I did not build
 
-Twelve days. +8,838 / -1,619 across 557 file changes, into a production learning platform with real users, every change reviewed and merged by the repository owner.
+Twelve days. +8,838 / -1,619 across 557 file changes, into a production learning platform with real users. The repository owner merged 16 of the pull requests and I merged 11.
 
 Security hardening (exception leakage across 226 files, Origin checks on 60 mutating endpoints, a sanitiser bypass, session revocation), an end-to-end suite covering the seven launch-critical flows behind a CI gate, and a sitewide search feature built from the backend through to voice input.
 
-Including the one where CI went red on my branch and the cause turned out to **predate my work by three days** - a registration validation rule silently failing a test fixture, bisected through the run history and confirmed from the failed run's Playwright snapshot. Reading the evidence beat blaming my own diff.
+Including the one where CI went red on my branch and the cause turned out to **predate my branch by two days** - a registration validation rule silently failing a test fixture, bisected through the run history and confirmed from the failed run's Playwright snapshot. Reading the evidence beat blaming my own diff.
 
 The codebase is private, so the [case study](case-studies/zabira-academy.md) is the record.
 

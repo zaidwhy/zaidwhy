@@ -51,6 +51,6 @@ Both are archived with a permanent DOI and carry `CITATION.cff`. Cite those reco
 
 ## Reuse
 
-The code in my repositories is MIT licensed - use it, with the copyright notice retained as the licence requires. The prose and artwork on this profile are not part of that grant: **(c) 2026 Zaid Ali Syed, all rights reserved.**
+Most of the code in my repositories is MIT licensed, and each of those carries a LICENSE file - use it, with the copyright notice retained as the licence requires. The prose and artwork on this profile are not part of that grant: **(c) 2026 Zaid Ali Syed, all rights reserved.**
 
 If you want to build a profile like this one, take the idea, not the file. The idea is the interesting part anyway: make every claim link to the artifact that proves it.

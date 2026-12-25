@@ -46,9 +46,9 @@ REPOS = {
     "dreamos-college-project": ("chamber", "DreamOS", "A file manager that finds things by what they mean, not where they were put.",
                                 ["final-year B.Tech project", "imports the personal-llm kernel", "MGM University, IICT"]),
     "coldread": ("research", "COLD READ", "How long you stay anonymous depends on the model reading you, not on the text.",
-                 ["50, 800 or 1600 words", "3 model families, negative control held", "DOI 10.5281/zenodo.22309660"]),
+                 ["25, 50 or 100 words", "3 model families, negative control held", "DOI 10.5281/zenodo.22309660"]),
     "augur": ("research", "AUGUR", "A cutoff marks the edge of a corpus, not its centre.",
-              ["1938 cutoff, answers 1899", "2 model families, 14 probes", "DOI 10.5281/zenodo.22309658"]),
+              ["1930 cutoff, answers 1850", "2 model families, 14 probes", "DOI 10.5281/zenodo.22309658"]),
     "longmemeval-key-audit": ("research", "LongMemEval Key Audit", "Does the benchmark's own evidence support its gold answers?",
                               ["protocol frozen at prereg-v1", "parked after 5 of 141 items", "no findings claimed"]),
 }
