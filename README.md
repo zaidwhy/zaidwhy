@@ -67,14 +67,14 @@ If any of it does not reproduce, the claim above is wrong and I want to know.
 **Recent activity, pulled live from the repos below every night, not written by hand:**
 
 <!-- ACTIVITY:START -->
+- `2026-12-25` **CivilizationOS** - Keep-warm: a 429 from Render's edge is a warning, not an outage [skip r... ([`81092ef`](https://github.com/zaidwhy/CivilizationOS/commit/81092efb5f218bc0ad1116b9944e790149693730))
+- `2026-12-24` **personal-llm** - Plates and diagram: used by three apps, 185 tests, gate on the best sim... ([`ebf9919`](https://github.com/zaidwhy/personal-llm/commit/ebf99191f19f6d9c9e2bc5aa78812b731f85f367))
+- `2026-12-24` **personal-llm** - README and sample note: say which part of the kernel each downstream ap... ([`55cc006`](https://github.com/zaidwhy/personal-llm/commit/55cc0065e8a541c9be801a31aee6992281bdc86f))
+- `2026-12-24` **personal-llm** - Judge grounding by the most similar chunk, not the top-ranked one; make... ([`778bbad`](https://github.com/zaidwhy/personal-llm/commit/778bbad302943ed8c4badc6ca005f4f7797eccf6))
+- `2026-12-24` **personal-llm** - Default the data folder to the user's home on other machines; README sa... ([`9d082f2`](https://github.com/zaidwhy/personal-llm/commit/9d082f2af700775cfdcd390e70142abeca3f5521))
 - `2026-12-23` **github-pr-agent** - README: test count is 84 in both places ([`656254f`](https://github.com/zaidwhy/github-pr-agent/commit/656254ffc6e8ac90725c20143c57dde8a0e11e93))
 - `2026-12-23` **second-brain** - README: test count is 116 in both places ([`74f2a3e`](https://github.com/zaidwhy/second-brain/commit/74f2a3eb72c55a0778697668f276859ea25d917c))
 - `2026-12-15` **dreamos-college-project** - Update the cookie crate to 0.18.4 in the Tauri lockfile ([`64347d5`](https://github.com/zaidwhy/dreamos-college-project/commit/64347d5773ef3819398cd313185938f6af72ee40))
-- `2026-12-15` **dreamos-college-project** - Update filelock to the patched 4.3.0 release ([`35aad18`](https://github.com/zaidwhy/dreamos-college-project/commit/35aad1882307ade69ebcdca26044443c0b706e1c))
-- `2026-12-15` **second-brain** - Stop tracking the local venv freeze; requirements.txt is the dependency... ([`c37e4a2`](https://github.com/zaidwhy/second-brain/commit/c37e4a23dd8ba95a0c097052b3145ef9f3513092))
-- `2026-12-15` **resume-job-fit-ai** - Stop tracking the local venv freeze; requirements.txt is the dependency... ([`475ee9c`](https://github.com/zaidwhy/resume-job-fit-ai/commit/475ee9c0c7127f9f8b80f0dc355361fc02ab5c35))
-- `2026-12-15` **CivilizationOS** - Stop tracking the local venv freeze; requirements.txt is the dependency... ([`16cbe26`](https://github.com/zaidwhy/CivilizationOS/commit/16cbe26e861e0558871bc500a47130dfdc2a3470))
-- `2026-12-14` **dreamos-college-project** - Merge pull request #2 from zaidwhy/contribution/titanium-ui-only ([`1ba98d4`](https://github.com/zaidwhy/dreamos-college-project/commit/1ba98d46fc8dd70e5b85d40247b28bc80b45fa15))
 <!-- ACTIVITY:END -->
 
 ---
@@ -175,7 +175,7 @@ One memory kernel, built once and used by three apps: second-brain imports its m
 | [CivilizationOS](https://civilization-os-murex.vercel.app) | `200 OK` |
 | [AFTERSHOCK](https://aftershock-qloo.vercel.app) | `200 OK` |
 
-*checked 2026-12-24 09:53 UTC, by the workflow that runs this page*
+*checked 2026-12-25 09:55 UTC, by the workflow that runs this page*
 <!-- STATUS:END -->
 
 ### [CivilizationOS](https://github.com/zaidwhy/CivilizationOS) - a society of agents, and a retrieval method that failed first
