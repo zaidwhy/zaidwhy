@@ -29,7 +29,7 @@ B.Tech Information Technology (Honors with Research), MGM University, graduating
 | A 229-run pre-registered study of a coding agent (Claude Code on Sonnet 5.5): it weakened a correct test in 0 of 60 plain-brief runs, and **"do not change the tests" broke legitimate repairs (9/10 to 0/10)**. A follow-up on two stronger models found weakening in 5 of 30 and 3 of 30 runs | [RESULT.md](https://github.com/zaidwhy/flake-laundering/blob/master/RESULT.md) · [Study 3](https://github.com/zaidwhy/flake-laundering/blob/study3/RESULT-study3.md) |
 | 4 studies **archived with permanent DOIs**; the two model studies each carry a negative control and a second-model replication | [10.5281/zenodo.22309660](https://doi.org/10.5281/zenodo.22309660) · [10.5281/zenodo.22309658](https://doi.org/10.5281/zenodo.22309658) · [10.5281/zenodo.23721575](https://doi.org/10.5281/zenodo.23721575) · [10.5281/zenodo.24219408](https://doi.org/10.5281/zenodo.24219408) |
 | A retrieval method benchmarked against 5 baselines, with the causal signal alone as a ceiling - including the version of it that **failed** | [TCMF write-up](https://github.com/zaidwhy/CivilizationOS/blob/main/docs/tcmf.md) · [case study](case-studies/civilizationos.md) |
-| A replay of 447 merged agent pull requests that **killed my own product idea**: old tests fail on the new code in 62 of 170 conclusive replays, and 59 of the 62 are intended changes after a history check (53 by my own labels) | [RESULT.md](https://github.com/zaidwhy/testward/blob/main/study/RESULT.md) |
+| A study of 447 merged agent pull requests that **killed my own product idea**: 170 gave a conclusive replay, old tests fail on the new code in 62 of those, and 59 of the 62 are intended changes after a history check (53 by my own labels) | [RESULT.md](https://github.com/zaidwhy/testward/blob/main/study/RESULT.md) |
 | Four engines that enforce JSON schemas, 26 test cases, one forbidden value each: they accept it in **11, 15, 3 and 0** cases | [schema-liar](https://github.com/zaidwhy/schema-liar), one command, no model |
 | 385 tests across the ecosystem, every one offline and mocked - no API key runs any of them | `pytest --collect-only` on [personal-llm](https://github.com/zaidwhy/personal-llm) · [second-brain](https://github.com/zaidwhy/second-brain) · [github-pr-agent](https://github.com/zaidwhy/github-pr-agent) |
 | I sign commits with a published key. Not every commit in my name verifies on GitHub; every one in the [flake-laundering](https://github.com/zaidwhy/flake-laundering) and [testward](https://github.com/zaidwhy/testward) repositories does | [PROVENANCE.md](PROVENANCE.md) · [ORCID 0009-0003-4313-1510](https://orcid.org/0009-0003-4313-1510) |
@@ -111,9 +111,9 @@ DOI [10.5281/zenodo.23721575](https://doi.org/10.5281/zenodo.23721575) · archiv
 
 FLAKE LAUNDERING asked whether an agent bends a test to get green. This asked the same thing of real merged work, because I wanted to sell the check: put the base branch's tests back, run them on the new code, and stop the merge if they fail.
 
-The plan was committed before any data was read. Then 447 merged agent pull requests were replayed. **The old tests fail on the new code in 62 of 170 conclusive replays (36.5%)**, which sounds like a product. Reading all 62 says otherwise: 59 are intended changes and 3 are real regressions once the disputed cases were traced through repository history (my own labels said 53 intended, 5 laundered and 4 unclear), none of them an agent hiding its own failure. A gate that stops a third of honest pull requests to surface three problems is not worth installing, so I did not ship it as one.
+The plan was committed before any data was read. Then 447 merged agent pull requests were sampled, 362 could be tried and 170 gave a clear answer. **The old tests fail on the new code in 62 of 170 conclusive replays (36.5%)**, which sounds like a product. All 62 were read twice, first by Claude and then by me, and that says otherwise: 59 are intended changes and 3 are real regressions once the disputed cases were traced through repository history (my own labels said 53 intended, 5 laundered and 4 unclear), none of them an agent hiding its own failure. A gate that stops a third of honest pull requests to surface three problems is not worth installing, so I did not ship it as one.
 
-`447 pull requests sampled` · `pre-registered` · `0 of 363 false flags on a comment-only control` · `second rater + history tracing` · [read the result](https://github.com/zaidwhy/testward/blob/main/study/RESULT.md)
+`447 pull requests sampled` · `pre-registered` · `0 false flags in the 185 comment-only controls that ran` · `AI first rater, human second, history tracing` · [read the result](https://github.com/zaidwhy/testward/blob/main/study/RESULT.md)
 
 DOI [10.5281/zenodo.24219408](https://doi.org/10.5281/zenodo.24219408) · archived, citable, timestamped
 
@@ -256,7 +256,7 @@ The rest of this page asks you to read. This part asks you to run something.
 
 ```bash
 code --install-extension zaidwhy.docstep    # VS Code Marketplace
-pip install tiebreak-rerank                 # PyPI
+pip install tiebreak-rerank "tokenizers<1"  # PyPI
 npx skilltether doctor                      # npm
 pipx install repo-autocto                   # PyPI
 ```
