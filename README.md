@@ -67,14 +67,14 @@ If any of it does not reproduce, the claim above is wrong and I want to know.
 **Recent activity, pulled live from the repos below every night, not written by hand:**
 
 <!-- ACTIVITY:START -->
-- `2026-12-25` **CivilizationOS** - Keep-warm: a 429 from Render's edge is a warning, not an outage [skip r... ([`81092ef`](https://github.com/zaidwhy/CivilizationOS/commit/81092efb5f218bc0ad1116b9944e790149693730))
-- `2026-12-24` **personal-llm** - Plates and diagram: used by three apps, 185 tests, gate on the best sim... ([`ebf9919`](https://github.com/zaidwhy/personal-llm/commit/ebf99191f19f6d9c9e2bc5aa78812b731f85f367))
-- `2026-12-24` **personal-llm** - README and sample note: say which part of the kernel each downstream ap... ([`55cc006`](https://github.com/zaidwhy/personal-llm/commit/55cc0065e8a541c9be801a31aee6992281bdc86f))
-- `2026-12-24` **personal-llm** - Judge grounding by the most similar chunk, not the top-ranked one; make... ([`778bbad`](https://github.com/zaidwhy/personal-llm/commit/778bbad302943ed8c4badc6ca005f4f7797eccf6))
-- `2026-12-24` **personal-llm** - Default the data folder to the user's home on other machines; README sa... ([`9d082f2`](https://github.com/zaidwhy/personal-llm/commit/9d082f2af700775cfdcd390e70142abeca3f5521))
-- `2026-12-23` **github-pr-agent** - README: test count is 84 in both places ([`656254f`](https://github.com/zaidwhy/github-pr-agent/commit/656254ffc6e8ac90725c20143c57dde8a0e11e93))
-- `2026-12-23` **second-brain** - README: test count is 116 in both places ([`74f2a3e`](https://github.com/zaidwhy/second-brain/commit/74f2a3eb72c55a0778697668f276859ea25d917c))
-- `2026-12-15` **dreamos-college-project** - Update the cookie crate to 0.18.4 in the Tauri lockfile ([`64347d5`](https://github.com/zaidwhy/dreamos-college-project/commit/64347d5773ef3819398cd313185938f6af72ee40))
+- `2026-12-26` **recall** - keep the token and search words out of the server log; accept a Bearer... ([`59aac3b`](https://github.com/zaidwhy/recall/commit/59aac3bfa3709756f837acf1d6a65b76f4f1545e))
+- `2026-12-26` **coldread** - Release v1.5.2: the live app follows the crossed-order correction ([`467ef10`](https://github.com/zaidwhy/coldread/commit/467ef10a8ce9ee0ea74d746651f53e3322fe1545))
+- `2026-12-26` **augur** - Release v1.0.6: name the weights and commit the Modelfiles; state each... ([`3a3df32`](https://github.com/zaidwhy/augur/commit/3a3df3294ab15b7197dbe39eb9a94a4cf451f634))
+- `2026-12-26` **recall** - Log 26 Dec; test badge 55 ([`0f21907`](https://github.com/zaidwhy/recall/commit/0f21907712369cb16b193cde4149bfe9c8d7ad5b))
+- `2026-12-26` **recall** - Vite 6.4.6: closes the dev-server alert ([`839b281`](https://github.com/zaidwhy/recall/commit/839b28185e2fc4d4fbfbcbcc381bb9bb38a8e124))
+- `2026-12-26` **recall** - Metrics: request and vision-call times at /metrics, with no paths, ids... ([`dca1f78`](https://github.com/zaidwhy/recall/commit/dca1f78c48332eef43e6a6954ebf8a20665b3bdb))
+- `2026-12-25` **augur** - Release v1.0.5: corrections ([`0c4e838`](https://github.com/zaidwhy/augur/commit/0c4e8382b8eb5d6ea83ff2953b9af5dbe4e5c87e))
+- `2026-12-25` **coldread** - Release v1.5.1: corrections ([`535b1b0`](https://github.com/zaidwhy/coldread/commit/535b1b0acc5a9ee95445af75fd8eb56da2525dcb))
 <!-- ACTIVITY:END -->
 
 ---
@@ -175,7 +175,7 @@ One memory kernel, built once and used by three apps: second-brain imports its m
 | [CivilizationOS](https://civilization-os-murex.vercel.app) | `200 OK` |
 | [AFTERSHOCK](https://aftershock-qloo.vercel.app) | `200 OK` |
 
-*checked 2026-12-25 09:55 UTC, by the workflow that runs this page*
+*checked 2026-12-26 09:28 UTC, by the workflow that runs this page*
 <!-- STATUS:END -->
 
 ### [CivilizationOS](https://github.com/zaidwhy/CivilizationOS) - a society of agents, and a retrieval method that failed first
